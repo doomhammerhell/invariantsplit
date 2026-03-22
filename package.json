@@ -56,7 +56,7 @@
     "lint-staged": "^16.3.0",
     "markdownlint-cli2": "^0.21.0",
     "prettier": "^3.5.3",
-    "solhint": "^6.0.3"
+    "solhint": "^6.1.0"
   },
   "lint-staged": {
     "*.{json,yml,yaml}": [
