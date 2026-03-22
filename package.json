@@ -54,7 +54,7 @@
     "huff-neo-js": "^1.5.14",
     "husky": "^9.1.7",
     "lint-staged": "^16.3.0",
-    "markdownlint-cli2": "^0.21.0",
+    "markdownlint-cli2": "^0.22.0",
     "prettier": "^3.5.3",
     "solhint": "^6.0.3"
   },
